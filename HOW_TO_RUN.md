@@ -33,16 +33,21 @@ The app requires a Google Gemini API key to function correctly.
 
 ### 4. Run the Application
 ```powershell
-streamlit run app.py
+# For the Professional version with new features (Multi-session, Image Extraction, Sources)
+streamlit run rag_chatbot.py
+
+# For the basic version (deprecated)
+# streamlit run app.py
 ```
 
 ---
 
 ## 📂 Project Structure
-- `app.py`: The main Gemini-powered version (Recommended).
-- `rag_chatbot.py`: A local fallback version using GPT-2 (no API key required but less accurate).
+- `rag_chatbot.py`: **Professional Version** (Recommended). Includes Multi-session chat, robust Image Extraction, and detailed Source Attribution.
+- `app.py`: Basic Gemini-only version (Simplified UI).
 - `data/`: Place your PDFs here (e.g., `Robotic.pdf`).
 - `vectorstore/`: Local database storage for your PDF content.
+- `figures/`: (Optional) Storage for extracted images and figures.
 
 ## 🛠️ Common Fixes
 - **ModuleNotFoundError**: Ensure you have activated the `venv` and run `pip install -r requirements.txt`.
