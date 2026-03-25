@@ -17,12 +17,11 @@ from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from google import genai
 
 
-# ==================================================
-# 🔑 PASTE YOUR GEMINI API KEY BELOW (between the "")
-# Get your FREE key: https://aistudio.google.com/app/apikey
-# ==================================================
-GEMINI_API_KEY = "AIzaSyAtP2dJC4UW6CFkSCpAqtDCQzU6NG0QwZo"
-# ==================================================
+# 🔑 API Key (Your previous key was leaked and deactivated)
+GEMINI_API_KEY = st.sidebar.text_input("Gemini API Key", type="password", key="app_key")
+if not GEMINI_API_KEY:
+    st.warning("Please enter your Gemini API Key in the sidebar.")
+    st.stop()
 
 
 # ---------------------------

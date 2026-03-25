@@ -1,7 +1,12 @@
-langchain
-langchain-google-genai
-google-genai
+streamlit
 pypdf
 pymupdf
 faiss-cpu
-streamlit
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+transformers
+torch
+accelerate
+numpy
