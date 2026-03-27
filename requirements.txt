@@ -3,10 +3,11 @@ pypdf
 pymupdf
 faiss-cpu
 langchain
-langchain-community
-langchain-huggingface
-sentence-transformers
+langchain-community     
+langchain-huggingface   
+sentence-transformers   
 transformers
 torch
 accelerate
 numpy
+google-genai
